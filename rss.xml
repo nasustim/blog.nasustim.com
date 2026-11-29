@@ -67,7 +67,7 @@ Coherence が A1 になったのは、おそらく一問一答形式の質問で
 
 短時間で CEFR 基準の細かい項目別スコアまで返ってくるので、英語学習を進める上でのベンチマーク計測としては十分役に立ちそうである。
 
-ただ、ビジネス向け Web 版と個人向けアプリ版ではスコアの出方に微妙な差がありそうなので、伸びを測るなら同じ版で継続して受けるのが良さそう。
+ただ、ビジネス向け Web 版と個人向けアプリ版ではスコアの出方に微妙な差がありそうなので、伸びを測るならアプリ or Web どちらかで継続して受けるのが良さそう。
 アプリ版が無料で受けられるうちに、定期的に受験してみようと思う。</content:encoded></item><item><title>米国のオンライン修士に入学した</title><link>https://blog.nasustim.com/entry/enrolled-in-online-cs-masters/</link><guid isPermaLink="true">https://blog.nasustim.com/entry/enrolled-in-online-cs-masters/</guid><description>今年の 5 月から University of Colorado Boulder のオンライン修士課程に入学した。 専攻はコンピュータサイエンスだ。 AI がソフトウェアエンジニアリング業務の多くを代替し始めたこのご時世に今更感は否めないが、どんな判断で入学に至ったのかを記録しておきたい。 経緯 小学生の頃にプロ...</description><pubDate>Thu, 01 Oct 2026 11:21:23 GMT</pubDate><content:encoded>import Picture from &apos;@/astro-custom-components/picture.astro&apos;;
 import admittionLetter from &apos;@/content/assets/enrolled-in-online-cs-masters/admittion-letter.png&apos;;
 
