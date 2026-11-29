@@ -23,8 +23,8 @@ Web サイトは以下の通り。CEFR に基づいた計測が可能、オン�
 個人向けは一日一回受けられるようなので、定期的に受験してレベルを確認するのに向いていると感じた。
 
 
-一方で、本当にそうなのかは判断し難いが、ビジネス向けの試験の方が若干難易度が高い、日本語でも即答できるか怪しい質問がいくつか盛り込まれている印象を受けた。
-
+一方で、本当に意図されているのかは判断し難いけど、ビジネス向け Web 版の方が若干難易度が高い印象を受けた。
+日本語で聞かれても即答できるか怪しいような、少し踏み込んだ質問がいくつか盛り込まれていたからである。
 
 ## 自分の結果
 
@@ -40,8 +40,11 @@ Web サイトは以下の通り。CEFR に基づいた計測が可能、オン�
 | Coherence（一貫性） | A1 |
 | Phonology（音韻） | B2 and above |
 
-結構手厳しい。Coherence の評価が A1 というのは、おそらく一問一答形式の質問で2問、質問の目的語部分（`How do you think about ～`的な質問の`〜`部分）が聞き取れず、`I&apos;m not exactly sure, but ...` のような苦し紛れの回答をしてしまったためだと思う。リスニング能力も含めて B1 レベルという評価だと思えば妥当かもしれない。
+結構手厳しい。
+Range / Fluency / Phonology が `B2 and above` と高めに出た一方で、Accuracy と Interaction は A2、Coherence に至っては A1 と項目間の落差が大きい。
 
+Coherence が A1 になったのは、おそらく一問一答形式の質問で 2 問、質問の目的語部分（`How do you think about ～` 的な質問の `～` 部分）が聞き取れず、`I&apos;m not exactly sure, but ...` のような苦し紛れの回答をしてしまったためだと思う。
+質問を聞き漏らすとダイレクトに評価に響くあたり、リスニング能力も含めて B1 レベルという評価だと思えば妥当かもしれない。
 
 ### 2 回目（個人向けアプリ版）
 
@@ -55,13 +58,17 @@ Web サイトは以下の通り。CEFR に基づいた計測が可能、オン�
 | Coherence（一貫性） | B1 |
 | Phonology（音韻） | B1 |
 
-個人向けアプリ版の方が、全体的に評価が甘めな印象を受けた。こちらは際どい質問がなかったからか、特に Coherence が改善できている。
+総合評価は B1 High に上がり、1 回目で足を引っ張っていた Accuracy / Interaction / Coherence が揃って B1 まで持ち直した。
+個人向けアプリ版は際どい質問や聞き取りづらい質問が少なかったからか、質問の意図を取り違えずに答えられた分、特に Coherence が改善したのだろう。
 
+一方で、Phonology だけは `B2 and above` から B1 に下がってしまった。示されたグラフを英語で説明する問題でグダグダになってしまったのが響いたのだろう。
 
 ## まとめ
 
-お手軽に何度も受験できるのが良い点で、定期的に自分の英語力を確認するのに向いていると感じた。
-一方で、ビジネス向けの試験と個人向けの試験で評価基準が微妙に違いそうなので、注意が必要である。</content:encoded></item><item><title>米国のオンライン修士に入学した</title><link>https://blog.nasustim.com/entry/enrolled-in-online-cs-masters/</link><guid isPermaLink="true">https://blog.nasustim.com/entry/enrolled-in-online-cs-masters/</guid><description>今年の 5 月から University of Colorado Boulder のオンライン修士課程に入学した。 専攻はコンピュータサイエンスだ。 AI がソフトウェアエンジニアリング業務の多くを代替し始めたこのご時世に今更感は否めないが、どんな判断で入学に至ったのかを記録しておきたい。 経緯 小学生の頃にプロ...</description><pubDate>Thu, 01 Oct 2026 11:21:23 GMT</pubDate><content:encoded>import Picture from &apos;@/astro-custom-components/picture.astro&apos;;
+短時間で CEFR 基準の細かい項目別スコアまで返ってくるので、英語学習を進める上でのベンチマーク計測としては十分役に立ちそうである。
+
+ただ、ビジネス向け Web 版と個人向けアプリ版ではスコアの出方に微妙な差がありそうなので、伸びを測るなら同じ版で継続して受けるのが良さそう。
+アプリ版が無料で受けられるうちに、定期的に受験してみようと思う。</content:encoded></item><item><title>米国のオンライン修士に入学した</title><link>https://blog.nasustim.com/entry/enrolled-in-online-cs-masters/</link><guid isPermaLink="true">https://blog.nasustim.com/entry/enrolled-in-online-cs-masters/</guid><description>今年の 5 月から University of Colorado Boulder のオンライン修士課程に入学した。 専攻はコンピュータサイエンスだ。 AI がソフトウェアエンジニアリング業務の多くを代替し始めたこのご時世に今更感は否めないが、どんな判断で入学に至ったのかを記録しておきたい。 経緯 小学生の頃にプロ...</description><pubDate>Thu, 01 Oct 2026 11:21:23 GMT</pubDate><content:encoded>import Picture from &apos;@/astro-custom-components/picture.astro&apos;;
 import admittionLetter from &apos;@/content/assets/enrolled-in-online-cs-masters/admittion-letter.png&apos;;
 
 &lt;Picture src={admittionLetter} alt=&quot;My admission was accepted!&quot; /&gt;
