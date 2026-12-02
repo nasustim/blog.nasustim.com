@@ -4,7 +4,7 @@
 
 ## PROGOS とは
 
-Web サイトは以下の通り。CEFR に基づいた計測が可能、オンラインですぐに受験でき、料金もお安いというのが売りだそうだ。
+Web サイトは以下の通り。CEFR[^cefr] に基づいた計測が可能、オンラインですぐに受験でき、料金もお安いというのが売りだそうだ。
 
 [https://progos.ai/](https://progos.ai/)
 
@@ -61,14 +61,18 @@ Coherence が A1 になったのは、おそらく一問一答形式の質問で
 総合評価は B1 High に上がり、1 回目で足を引っ張っていた Accuracy / Interaction / Coherence が揃って B1 まで持ち直した。
 個人向けアプリ版は際どい質問や聞き取りづらい質問が少なかったからか、質問の意図を取り違えずに答えられた分、特に Coherence が改善したのだろう。
 
-一方で、Phonology だけは `B2 and above` から B1 に下がってしまった。示されたグラフを英語で説明する問題でグダグダになってしまったのが響いたのだろう。
+一方で、Phonology だけは B2 and above から B1 に下がってしまった。示されたグラフを英語で説明する問題でグダグダになってしまったのが響いたのだろう。
 
 ## まとめ
 
 短時間で CEFR 基準の細かい項目別スコアまで返ってくるので、英語学習を進める上でのベンチマーク計測としては十分役に立ちそうである。
 
 ただ、ビジネス向け Web 版と個人向けアプリ版ではスコアの出方に微妙な差がありそうなので、伸びを測るならアプリ or Web どちらかで継続して受けるのが良さそう。
-アプリ版が無料で受けられるうちに、定期的に受験してみようと思う。</content:encoded></item><item><title>米国のオンライン修士に入学した</title><link>https://blog.nasustim.com/entry/enrolled-in-online-cs-masters/</link><guid isPermaLink="true">https://blog.nasustim.com/entry/enrolled-in-online-cs-masters/</guid><description>今年の 5 月から University of Colorado Boulder のオンライン修士課程に入学した。 専攻はコンピュータサイエンスだ。 AI がソフトウェアエンジニアリング業務の多くを代替し始めたこのご時世に今更感は否めないが、どんな判断で入学に至ったのかを記録しておきたい。 経緯 小学生の頃にプロ...</description><pubDate>Thu, 01 Oct 2026 11:21:23 GMT</pubDate><content:encoded>import Picture from &apos;@/astro-custom-components/picture.astro&apos;;
+アプリ版が無料で受けられるうちに、定期的に受験してみようと思う。
+
+----
+
+[^cefr]: Common European Framework of Reference for Languages; https://ja.wikipedia.org/wiki/%E3%83%A8%E3%83%BC%E3%83%AD%E3%83%83%E3%83%91%E8%A8%80%E8%AA%9E%E5%85%B1%E9%80%9A%E5%8F%82%E7%85%A7%E6%9E%A0</content:encoded></item><item><title>米国のオンライン修士に入学した</title><link>https://blog.nasustim.com/entry/enrolled-in-online-cs-masters/</link><guid isPermaLink="true">https://blog.nasustim.com/entry/enrolled-in-online-cs-masters/</guid><description>今年の 5 月から University of Colorado Boulder のオンライン修士課程に入学した。 専攻はコンピュータサイエンスだ。 AI がソフトウェアエンジニアリング業務の多くを代替し始めたこのご時世に今更感は否めないが、どんな判断で入学に至ったのかを記録しておきたい。 経緯 小学生の頃にプロ...</description><pubDate>Thu, 01 Oct 2026 11:21:23 GMT</pubDate><content:encoded>import Picture from &apos;@/astro-custom-components/picture.astro&apos;;
 import admittionLetter from &apos;@/content/assets/enrolled-in-online-cs-masters/admittion-letter.png&apos;;
 
 &lt;Picture src={admittionLetter} alt=&quot;My admission was accepted!&quot; /&gt;
