@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Mitsuhiro Hibino&apos;s Blog</title><description>Latest articles from Mitsuhiro Hibino&apos;s blog (https://blog.nasustim.com)</description><link>https://blog.nasustim.com/</link><language>ja</language><item><title>2026年の振り返り</title><link>https://blog.nasustim.com/entry/retrospective-2026/</link><guid isPermaLink="true">https://blog.nasustim.com/entry/retrospective-2026/</guid><description>昨年の振り返り → https://blog.nasustim.com/entry/retrospective-2025 X を眺めていたら沢山の振り返り記事ポストが目に入ったので、僕も書いてみる。 仕事 今年のトピックをまとめると、前半は「PM業とAI活用」、後半は「セキュリティ対策」だろう。 今年4月から社内...</description><pubDate>Wed, 30 Dec 2026 15:46:40 GMT</pubDate><content:encoded>import Movie from &apos;@/astro-custom-components/movie.astro&apos;;
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Mitsuhiro Hibino&apos;s Blog</title><description>Latest articles from Mitsuhiro Hibino&apos;s blog (https://blog.nasustim.com)</description><link>https://blog.nasustim.com/</link><language>ja</language><item><title>2026年の振り返り</title><link>https://blog.nasustim.com/entry/retrospective-2026/</link><guid isPermaLink="true">https://blog.nasustim.com/entry/retrospective-2026/</guid><description>X を眺めていたら沢山の振り返り記事ポストが目に入ったので、僕も書いてみる。 昨年の振り返り → https://blog.nasustim.com/entry/retrospective-2025 仕事 今年のトピックをまとめると、前半は「PM業とAI活用」、後半は「セキュリティ対策」だろう。 今年4月から社内...</description><pubDate>Wed, 30 Dec 2026 15:46:40 GMT</pubDate><content:encoded>import Movie from &apos;@/astro-custom-components/movie.astro&apos;;
 import Picture from &apos;@/astro-custom-components/picture.astro&apos;;
 import timelineTrips2026 from &apos;@/content/assets/retrospective-2026/timeline-trips-2026.mov&apos;;
 import korea01 from &apos;@/content/assets/retrospective-2026/korea01.jpg&apos;;
 
-昨年の振り返り → https://blog.nasustim.com/entry/retrospective-2025
-
 X を眺めていたら沢山の振り返り記事ポストが目に入ったので、僕も書いてみる。
+
+昨年の振り返り → https://blog.nasustim.com/entry/retrospective-2025
 
 &lt;Toc /&gt;
 
