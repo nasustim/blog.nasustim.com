@@ -20,7 +20,7 @@ X を眺めていたら沢山の振り返り記事ポストが目に入ったの
 動かせる/動かせない数字を整理すること、常にプロジェクト全体を俯瞰して起こりそうな問題を先回りして対処すること。これらが大切であることは疑いようがないが、PM業に集中する機会があったからこそ自覚的になれたと思う。結果的に、オンスケジュールで目標に到達することができた。自分にとってチャレンジングな状況だったが、挑戦したことは良い経験になった。
 
 システム移行を加速させる手段としてAI活用に注力した。それまで無かったローカル開発環境の整備から、ローカル環境での AI 活用ワークショップの開催まで、幅広く取り組んだ。
-2025年にはForward Deployed Engineerというロールがバズワードになっていたが、現場課題にフィットする形でのAI活用促進はその文脈でも説明できそうだ。
+2025年にはForward Deployed Engineer[^fde]というロールがバズワードになっていたが、現場課題にフィットする形でのAI活用促進はその文脈でも説明できそうだ。
 
 また、8,9月以降は主要ミドルウェアでバンバン脆弱性が見つかり、僕も例に漏れず対応に追われていた。
 PHP アップデートが公開される日本時間 23 時ごろに対応に当たったこともあった。
@@ -59,9 +59,9 @@ https://blog.nasustim.com/entry/enrolled-in-online-cs-masters
 
 ### 旅行
 
-&lt;Movie src={timelineTrips2026} caption={
-  &apos;今年の移動&apos;
-} /&gt;[^timeline]
+&lt;Movie src={timelineTrips2026} caption={&apos;今年の移動\nPowered by https://path-biz.com/timeline-visualizer/&apos;} /&gt;
+
+
 
 #### 3月: 台湾
 
@@ -89,7 +89,7 @@ https://blog.nasustim.com/entry/enrolled-in-online-cs-masters
 
 妻の休みに合わせて。航空券は往復LCC で、二人で7万円くらい。こちらも直前に取ったが、数ヶ月前に取っていればもう少し安く抑えられたかもしれない。
 
-&lt;Picture src={korea01} alt={&apos;初めての漢江ラーメン。近くのコンビニで袋麺を買ってこのようなマシンにセットして作る。&apos;} /&gt;
+&lt;Picture src={korea01} caption={&apos;初めての漢江ラーメン。近くのコンビニで袋麺を買ってこのようなマシンにセットして作る。&apos;} /&gt;
 
 
 ## 来年の目標
@@ -105,9 +105,11 @@ AI エージェントがとにかく賢くなり、職業エンジニアには�
 &lt;br /&gt;
 &lt;br /&gt;
 
-今年もお疲れさまでした。良いお年を。
+今年もお疲れさまでした。良いお年を〜
 
-[^timeline]: Powered by https://path-biz.com/timeline-visualizer/</content:encoded></item><item><title>PROGOS という英語スピーキングテストが良さそうだった</title><link>https://blog.nasustim.com/entry/2026-11-progos-speaking-test/</link><guid isPermaLink="true">https://blog.nasustim.com/entry/2026-11-progos-speaking-test/</guid><description>会社で新しい英語学習プログラムを試す機会をいただいた。 その際に、今現在の自分の英語力を測るために PROGOS というスピーキングテストを受けてほしいという指示を受け、実際に受験してみたらお手軽だしベンチマークを取るのに良さそうだったので、所感をまとめる。 PROGOS とは Web サイトは以下の通り。CEF...</description><pubDate>Sun, 29 Nov 2026 19:48:28 GMT</pubDate><content:encoded>会社で新しい英語学習プログラムを試す機会をいただいた。
+----
+
+[^fde]: https://en.wikipedia.org/wiki/Forward_deployed_engineer</content:encoded></item><item><title>PROGOS という英語スピーキングテストが良さそうだった</title><link>https://blog.nasustim.com/entry/2026-11-progos-speaking-test/</link><guid isPermaLink="true">https://blog.nasustim.com/entry/2026-11-progos-speaking-test/</guid><description>会社で新しい英語学習プログラムを試す機会をいただいた。 その際に、今現在の自分の英語力を測るために PROGOS というスピーキングテストを受けてほしいという指示を受け、実際に受験してみたらお手軽だしベンチマークを取るのに良さそうだったので、所感をまとめる。 PROGOS とは Web サイトは以下の通り。CEF...</description><pubDate>Sun, 29 Nov 2026 19:48:28 GMT</pubDate><content:encoded>会社で新しい英語学習プログラムを試す機会をいただいた。
 
 その際に、今現在の自分の英語力を測るために PROGOS というスピーキングテストを受けてほしいという指示を受け、実際に受験してみたらお手軽だしベンチマークを取るのに良さそうだったので、所感をまとめる。
 
@@ -184,7 +186,7 @@ Coherence が A1 になったのは、おそらく一問一答形式の質問で
 [^cefr]: Common European Framework of Reference for Languages; https://ja.wikipedia.org/wiki/%E3%83%A8%E3%83%BC%E3%83%AD%E3%83%83%E3%83%91%E8%A8%80%E8%AA%9E%E5%85%B1%E9%80%9A%E5%8F%82%E7%85%A7%E6%9E%A0</content:encoded></item><item><title>米国のオンライン修士に入学した</title><link>https://blog.nasustim.com/entry/enrolled-in-online-cs-masters/</link><guid isPermaLink="true">https://blog.nasustim.com/entry/enrolled-in-online-cs-masters/</guid><description>今年の 5 月から University of Colorado Boulder のオンライン修士課程に入学した。 専攻はコンピュータサイエンスだ。 AI がソフトウェアエンジニアリング業務の多くを代替し始めたこのご時世に今更感は否めないが、どんな判断で入学に至ったのかを記録しておきたい。 経緯 小学生の頃にプロ...</description><pubDate>Thu, 01 Oct 2026 11:21:23 GMT</pubDate><content:encoded>import Picture from &apos;@/astro-custom-components/picture.astro&apos;;
 import admittionLetter from &apos;@/content/assets/enrolled-in-online-cs-masters/admittion-letter.png&apos;;
 
-&lt;Picture src={admittionLetter} alt=&quot;My admission was accepted!&quot; /&gt;
+&lt;Picture src={admittionLetter} caption=&quot;My admission was accepted!&quot; /&gt;
 
 今年の 5 月から University of Colorado Boulder のオンライン修士課程に入学した。
 専攻はコンピュータサイエンスだ。  
@@ -544,15 +546,15 @@ JAL での旅はとにかく快適である。CA さん全員日本語が分か�
 
 ---
 
-&lt;Picture src={flightMenu01} alt=&quot;機内食メニュー1枚目&quot; /&gt;
-&lt;Picture src={flightMenu02} alt=&quot;機内食メニュー2枚目&quot; /&gt;
+&lt;Picture src={flightMenu01} caption=&quot;機内食メニュー1枚目&quot; /&gt;
+&lt;Picture src={flightMenu02} caption=&quot;機内食メニュー2枚目&quot; /&gt;
 
 食事が2回出た。どちらも美味でした。
 これとは別に軽食も一回出た。
 
 ---
 
-&lt;Picture src={flightRoute01} alt=&quot;フライトルート&quot; /&gt;
+&lt;Picture src={flightRoute01} caption=&quot;フライトルート&quot; /&gt;
 
 日本から北上してベーリング海を縦断したのち北極圏を通ってヘルシンキへ。ロシアの上空を通過できるようになればヨーロッパは更に近くなるんだろうな、と世界平和に想いを馳せる。
 
@@ -566,7 +568,7 @@ JAL での旅はとにかく快適である。CA さん全員日本語が分か�
 
 
 
-  &lt;Picture src={airport01} alt=&quot;ヘルシンキ・ヴァンター空港のボーディングブリッジから&quot; /&gt;
+  &lt;Picture src={airport01} caption=&quot;ヘルシンキ・ヴァンター空港のボーディングブリッジから&quot; /&gt;
 
 
 
@@ -590,14 +592,14 @@ HSL ではカバーエリア[^hsl-zones] x 有効期間でチケットを販売�
 
 https://www.hsl.fi/en/tickets-and-fares/hsl-app
 
-  &lt;Picture src={airport02} alt=&quot;空港駅へ降りるエスカレーター。21_21 DESIGN SIGHT を彷彿とさせるコンクリート打ちっぱなしの壁&quot; /&gt;
+  &lt;Picture src={airport02} caption=&quot;空港駅へ降りるエスカレーター。21_21 DESIGN SIGHT を彷彿とさせるコンクリート打ちっぱなしの壁&quot; /&gt;
 
 
-  &lt;Picture src={airport03} alt=&quot;駅構内の様子&quot; /&gt;
+  &lt;Picture src={airport03} caption=&quot;駅構内の様子&quot; /&gt;
 
 
 
-  &lt;Picture src={helCityscape02} alt=&quot;街で見かけたフェスの広告。北欧ではクラブミュージックもハードコアが好まれているようだ&quot; /&gt;
+  &lt;Picture src={helCityscape02} caption=&quot;街で見かけたフェスの広告。北欧ではクラブミュージックもハードコアが好まれているようだ&quot; /&gt;
 
 
 ## 念願のフィンランドサウナ
@@ -658,23 +660,23 @@ https://www.lonna.fi/en/services/sauna/
 
 ### マリメッコ本社で昼食 &amp; アウトレットショッピング
 
-  &lt;Picture src={helCityscape01} alt=&quot;ヘルシンキ中央駅から出発&quot; /&gt;
+  &lt;Picture src={helCityscape01} caption=&quot;ヘルシンキ中央駅から出発&quot; /&gt;
 
 
 電車で 20 分程度で着く [Herttoniami 駅](https://maps.app.goo.gl/vXNxue7ikevWQTXd6)[^hsl-coverage] で下車、そこから徒歩で 10 分程度で到着
 
 
-  &lt;Picture src={marimekkoHq01} alt=&quot;マリメッコ本社の社屋&quot; /&gt;
+  &lt;Picture src={marimekkoHq01} caption=&quot;マリメッコ本社の社屋&quot; /&gt;
 
 
-  &lt;Picture src={marimekkoHq02} alt=&quot;社員食堂が一般開放されている&quot; /&gt;
+  &lt;Picture src={marimekkoHq02} caption=&quot;社員食堂が一般開放されている&quot; /&gt;
 
 
 ### イッタラ・アラビアデザインセンターに行く
 
 マリメッコでのショッピングのあと、イッタラ・アラビアデザインセンターに行った。
 
-  &lt;Picture src={arabiaMuseum} alt=&quot;&gt;イッタラ・アラビアデザインセンターの外観。古い社屋と煙突がいい味を出している。&quot; /&gt;
+  &lt;Picture src={arabiaMuseum} caption=&quot;&gt;イッタラ・アラビアデザインセンターの外観。古い社屋と煙突がいい味を出している。&quot; /&gt;
 
 
 限定色のマグカップも買えてホクホク
@@ -687,7 +689,7 @@ https://www.lonna.fi/en/services/sauna/
 
 Lonnaと同じく離れ小島にあるサウナで、ボートを予約しておく必要がある。
 =
-  &lt;Picture src={uunisaariBoatSign} alt=&quot;ボートのお知らせ立て看板&quot; /&gt;
+  &lt;Picture src={uunisaariBoatSign} caption=&quot;ボートのお知らせ立て看板&quot; /&gt;
 
 
 予約が必要なことに直前で気づいたが、web フォームから予約して 10 分程度で来てくれた。
@@ -719,22 +721,22 @@ Uunisaari の落ち着いた雰囲気が気に入っているという話、フ�
 
 午前中は街中を散策。エロマンガというなんとも淫靡な響きのカフェは地元の人気店らしい。
 
-&lt;Picture src={eromangaWagon} alt=&quot;エロマンガワゴン&quot; /&gt;
-&lt;Picture src={ryeBread} alt=&quot;ライ麦パンは単体だと硬くて何とも言い難い味だが、バターやサーモンスープに付けるとなかなか美味しい&quot; /&gt;
+&lt;Picture src={eromangaWagon} caption=&quot;エロマンガワゴン&quot; /&gt;
+&lt;Picture src={ryeBread} caption=&quot;ライ麦パンは単体だと硬くて何とも言い難い味だが、バターやサーモンスープに付けるとなかなか美味しい&quot; /&gt;
 
 あっという間に正午近くになってしまった。急いで空港に向かった。
 
-&lt;Picture src={airportMoominShop} alt=&quot;ターミナル内のムーミン専門店&quot; /&gt;
-&lt;Picture src={airportMoominCafe} alt=&quot;ムーミンカフェ。ここもちょっとした観光地になっている。&quot; /&gt;
-&lt;Picture src={airportIceCream} alt=&quot;アイスを食べる妻&quot; /&gt;
+&lt;Picture src={airportMoominShop} caption=&quot;ターミナル内のムーミン専門店&quot; /&gt;
+&lt;Picture src={airportMoominCafe} caption=&quot;ムーミンカフェ。ここもちょっとした観光地になっている。&quot; /&gt;
+&lt;Picture src={airportIceCream} caption=&quot;アイスを食べる妻&quot; /&gt;
 
 ヘルシンキを夕方に出発し、翌朝羽田に到着する便だった。
 
 この日はカムチャツカ半島で火山噴火があった影響[^volcano]で、急遽ユーラシア大陸を横断するルートに変更されたらしい。  
 Finnair では北極圏の上空を通ると記念の証明書[^north-pole-diploma]がもらえることが知られているが、今回は残念ながらもらえなかった。
 
-&lt;Picture src={returnFlightMeal} alt=&quot;機内食; ミートボールは何肉か忘れてしまったが、トナカイ料理で出てきそうな味付けだった。ブルーベリージュースも添えられたフィンランドずくしのセットである。&quot; /&gt;
-&lt;Picture src={returnFlightRoute} alt=&quot;図らずもこの旅で地球を横断していたようだ。&quot; /&gt;
+&lt;Picture src={returnFlightMeal} caption=&quot;機内食; ミートボールは何肉か忘れてしまったが、トナカイ料理で出てきそうな味付けだった。ブルーベリージュースも添えられたフィンランドずくしのセットである。&quot; /&gt;
+&lt;Picture src={returnFlightRoute} caption=&quot;図らずもこの旅で地球を横断していたようだ。&quot; /&gt;
 
 
 また行きたいね、フィンランド。
@@ -791,7 +793,7 @@ IT 業界では常に話題の中心にいる LLM。2025年の現在、僕も職
 
 Gemini に頼りました。
 
-&lt;Picture src={ollama01} alt=&quot;Gemini の回答&quot; /&gt;
+&lt;Picture src={ollama01} caption=&quot;Gemini の回答&quot; /&gt;
 
 会話リンク: https://g.co/gemini/share/779a99352554
 
@@ -834,7 +836,7 @@ $ ollama pull gemma3:1b
 
 コマンドライン経由でのチャットも行えるようです。
 
-&lt;Picture src={ollama02} alt=&quot;Gemma 3 の回答&quot; /&gt;
+&lt;Picture src={ollama02} caption=&quot;Gemma 3 の回答&quot; /&gt;
 
 シャ、シャベッタ！
 
@@ -844,22 +846,22 @@ $ ollama pull gemma3:1b
 
 | 説明 | スクリーンショット |
 | --- | --- |
-|  インストール後初期画面 | &lt;Picture src={ollama03} alt=&quot;Continue インストール後初期画面&quot; /&gt; |
-| Get started を開くとこの画面が開くので Ollama を選択する | &lt;Picture src={ollama04} alt=&quot;Continue Get started 画面&quot; /&gt; |
+|  インストール後初期画面 | &lt;Picture src={ollama03} caption=&quot;Continue インストール後初期画面&quot; /&gt; |
+| Get started を開くとこの画面が開くので Ollama を選択する | &lt;Picture src={ollama04} caption=&quot;Continue Get started 画面&quot; /&gt; |
 
 ### 3. Ollama(Gemma 3)にコードを編集させる
 
 手順2の設定を終えたら、モデル一覧から Gemma 3 が選択できるようになっています。
 
-&lt;Picture src={ollama05} alt=&quot;Continue モデル一覧&quot; /&gt;
+&lt;Picture src={ollama05} caption=&quot;Continue モデル一覧&quot; /&gt;
 
 チャットは問題なさそうです。
 
-&lt;Picture src={ollama06} alt=&quot;Continue チャット画面&quot; /&gt;
+&lt;Picture src={ollama06} caption=&quot;Continue チャット画面&quot; /&gt;
 
 コードを選択して Add Highlighted Code to Context でチャット画面に指示のコンテクストとして追加できます。Copilot / Cursor と同じインターフェースですね。
 
-&lt;Picture src={ollama07} alt=&quot;Continue コンテクスト追加&quot; /&gt;
+&lt;Picture src={ollama07} caption=&quot;Continue コンテクスト追加&quot; /&gt;
 
 うーん、これじゃない...業務で使う Claude 3.7 Sonnet 辺りのモデルよりも明らかな知識/文脈理解の不足を感じます。より賢くてコーディングに特化したモデルを使う必要がありそうです。
 
@@ -867,7 +869,7 @@ $ ollama pull gemma3:1b
 
 https://ollama.com/library/qwen2.5-coder
 
-&lt;Picture src={ollama08} alt=&quot;Qwen 2.5 coder の回答&quot; /&gt;
+&lt;Picture src={ollama08} caption=&quot;Qwen 2.5 coder の回答&quot; /&gt;
 
 こちらは期待通りの出力が得られました 🙌
 
@@ -1074,7 +1076,7 @@ import touring03 from &apos;@/content/assets/2020-12-31-232539/20210101000303.jp
 
 ## 学業
 
-&lt;Picture src={masterWork} alt=&quot;修士作品: 《/module/Whom》&quot; /&gt;
+&lt;Picture src={masterWork} caption=&quot;修士作品: 《/module/Whom》&quot; /&gt;
 
 3月に大学院を修了しました。
 
@@ -1101,11 +1103,11 @@ import touring03 from &apos;@/content/assets/2020-12-31-232539/20210101000303.jp
 
 記事に登場するルネッサも東京に連れてきました。
 
-&lt;Picture src={touring01} alt=&quot;引っ越しの道中で立ち寄った東名浜名湖SA&quot; /&gt;
+&lt;Picture src={touring01} caption=&quot;引っ越しの道中で立ち寄った東名浜名湖SA&quot; /&gt;
 
-&lt;Picture src={touring02} alt=&quot;自粛ムードがピークだった4月にツーリングした帰りに立ち寄った新宿中央公園&quot; /&gt;
+&lt;Picture src={touring02} caption=&quot;自粛ムードがピークだった4月にツーリングした帰りに立ち寄った新宿中央公園&quot; /&gt;
 
-&lt;Picture src={touring03} alt=&quot;初めて有給を取得して行った湘南&quot; /&gt;
+&lt;Picture src={touring03} caption=&quot;初めて有給を取得して行った湘南&quot; /&gt;
 
 
 # 2021 年の目標
@@ -1141,7 +1143,7 @@ import bike03 from &apos;@/content/assets/20191213-1576163438/20191212223856.jpg
 
 # どんなバイク？
 
-&lt;Picture src={bike01} alt=&quot;図1: YAMAHA ルネッサ&quot; /&gt;
+&lt;Picture src={bike01} caption=&quot;図1: YAMAHA ルネッサ&quot; /&gt;
 
 これ、かっこいい。
 
@@ -1188,7 +1190,7 @@ YAMAHA が90年代に発売していた250cc V ツインの SRV250[^srv250]を�
 
 ## 軽微な故障なら自分でなんとかできそう
 
-&lt;Picture src={bike02} alt=&quot;図2: 機構がむき出し&quot; /&gt;
+&lt;Picture src={bike02} caption=&quot;図2: 機構がむき出し&quot; /&gt;
 
 キャブレーターで、かつエンジンの機構がむき出しなので、不具合が起こっても自分で何とかできそうな雰囲気があります。  
 この一年で
@@ -1220,7 +1222,7 @@ YAMAHA が90年代に発売していた250cc V ツインの SRV250[^srv250]を�
 バイクは退屈な日常に彩りを添えてくれました。
 
 
-&lt;Picture src={bike03} alt=&quot;図3: ライダーは心が健康&quot; /&gt;
+&lt;Picture src={bike03} caption=&quot;図3: ライダーは心が健康&quot; /&gt;
 
 バイクはいいぞ！
 
