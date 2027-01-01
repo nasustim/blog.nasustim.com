@@ -506,7 +506,10 @@ Scapy やコンテナ環境を使った演習も用意されていたので、�
 
 ---
 
-新たな環境では自分が一番素人だから、素直に学ぶ姿勢で臨むことが大事だと思う。</content:encoded></item><item><title>2025年の振り返り</title><link>https://blog.nasustim.com/entry/retrospective-2025/</link><guid isPermaLink="true">https://blog.nasustim.com/entry/retrospective-2025/</guid><description>2025年もあっという間にあと数時間で終わりを迎えるところだ。 僕にとっては怒涛の一年だった。仕事でも私生活でも変化が大きかった。 11月で31歳になったが、子どもの頃よりずっと時間の流れを速く感じていると思う。 時間やタスクとの向き合い方をアップデートする必要性を感じる。 仕事 株式会社MIXIで働いている。2...</description><pubDate>Wed, 31 Dec 2025 12:44:40 GMT</pubDate><content:encoded>2025年もあっという間にあと数時間で終わりを迎えるところだ。
+新たな環境では自分が一番素人だから、素直に学ぶ姿勢で臨むことが大事だと思う。</content:encoded></item><item><title>2025年の振り返り</title><link>https://blog.nasustim.com/entry/retrospective-2025/</link><guid isPermaLink="true">https://blog.nasustim.com/entry/retrospective-2025/</guid><description>2025年もあっという間にあと数時間で終わりを迎えるところだ。 僕にとっては怒涛の一年だった。仕事でも私生活でも変化が大きかった。 11月で31歳になったが、子どもの頃よりずっと時間の流れを速く感じていると思う。 時間やタスクとの向き合い方をアップデートする必要性を感じる。 仕事 株式会社MIXIで働いている。2...</description><pubDate>Wed, 31 Dec 2025 12:44:40 GMT</pubDate><content:encoded>import Picture from &apos;@/astro-custom-components/picture.astro&apos;;
+import toeic from &apos;@/content/assets/retrospective-2025/toeic.png&apos;;
+
+2025年もあっという間にあと数時間で終わりを迎えるところだ。
 僕にとっては怒涛の一年だった。仕事でも私生活でも変化が大きかった。
 
 11月で31歳になったが、子どもの頃よりずっと時間の流れを速く感じていると思う。
@@ -551,7 +554,7 @@ https://blog.nasustim.com/entry/moving-2025-spring
 
 去年はフィンランド、オーストラリア、韓国に行った。いいリフレッシュになった。
 
-フィンランド旅行についてはブログに書いた。
+フィンランド旅行についてはブログに書いたので、詳しい内容はこちらに任せる。
 
 https://blog.nasustim.com/entry/travel-to-finland-in-aug-2025
 
@@ -559,6 +562,18 @@ https://blog.nasustim.com/entry/travel-to-finland-in-aug-2025
 
 &lt;blockquote class=&quot;twitter-tweet&quot;&gt;&lt;p lang=&quot;ja&quot; dir=&quot;ltr&quot;&gt;3連休+2有給でオーストラリアに行って念願だった野生のペンギンの巣を見に行ってきた&lt;br /&gt;&lt;br /&gt;サンキューJAL特典旅行券 &lt;a href=&quot;https://t.co/03TdbT68NM&quot;&gt;pic.twitter.com/03TdbT68NM&lt;/a&gt;&lt;/p&gt;&amp;mdash; おみつ (@nasustim) &lt;a href=&quot;https://twitter.com/nasustim/status/1978831145186848805?ref_src=twsrc%5Etfw&quot;&gt;October 16, 2025&lt;/a&gt;&lt;/blockquote&gt; &lt;script async src=&quot;https://platform.twitter.com/widgets.js&quot; charset=&quot;utf-8&quot;&gt;&lt;/script&gt;
 
+
+### 英語
+
+[英語を使わなくなって](#仕事)から、せめて英語を学ぶモチベーションを高めようと夏頃にTOEIC L&amp;Rを受験した。
+
+2024年夏頃のスコアは770だったが、そこから少し伸びて820になった。
+800点以上は取りたいと思っていたのでなかなか嬉しい。
+
+&lt;Picture src={toeic} alt=&quot;LRの内訳&quot; /&gt;
+
+
+証明書はブロックチェーンで改竄されていないことを証明されているらしい https://iibc.cloudcerts.jp/viewer/cert/5aJemlWBgNAqgu68NgOA5VmIbVAVQ8JRxMKbBNkqX390UgqDZAOl04sl06nPnYpb
 
 ## 2026年の目標
 
