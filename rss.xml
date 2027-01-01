@@ -109,25 +109,23 @@ https://blog.nasustim.com/entry/enrolled-in-online-cs-masters
 
 #### 東京
 
-##### 八重猫（荻窪）
+##### 八重猫（荻窪）[^yaeneko]
 
 荻窪の沖縄そばのお店。さっぱりとした上品なお出汁の味わい。
 
 &lt;Picture src={yaenekoMeal} caption={&apos;沖縄そば&apos;} /&gt;
 
-https://www.instagram.com/yaeneko_okinawasoba/
 
-##### 中華菜MIX（西荻窪）
+##### 中華菜MIX（西荻窪）[^mix]
 
 西荻窪でいつもランチ時に並んでる中華料理屋さん。超うまい。
 
 &lt;Picture src={mixMeal} caption={&apos;担々麺&apos;} /&gt;
 
-https://www.instagram.com/chinese_restaurant_mix/
 
 #### 海外
 
-##### 山清ガーデン（ソウル）
+##### 山清ガーデン（ソウル）[^samcheon]
 
 実は去年訪れて気に入ったサムギョプサルのお店。今年のソウル旅行でもしっかりとリピさせていただいた。
 
@@ -135,46 +133,42 @@ https://www.instagram.com/chinese_restaurant_mix/
 
 &lt;Picture src={samcheonLiquor} caption={&apos;名物の山清ジンソーダ&apos;} /&gt;
 
-https://www.instagram.com/sancheongin/
 
-##### 夢炭（ソウル）
+##### 夢炭（ソウル）[^mongtan]
 
 CatchTable のオススメで見つけたお店。2,3時間待ってやっと入店できたが、それに見合う美味しさだった。
 
 &lt;Picture src={mongtanOutside} caption={&apos;店舗の外観。地下鉄龍山駅から歩いて3,4分ほどの場所。近くにはソウル駅から南に伸びた KTX の線路沿の下町が広がりディープな雰囲気。&apos;} /&gt;
 &lt;Picture src={mongtanMeal} caption={&apos;味付けがされた韓牛の焼肉。ほんのり甘くてとても美味しかった。&apos;} /&gt;
 
-https://www.instagram.com/mongtan_official/
 
-##### 嶼木（台北）
+##### 嶼木（台北）[^islandwood]
 
 台北駅北側の高速道路を挟んだエリアにあるカフェ。
 朝早く台北に到着して、アテもなくフラフラしていたら見つけた。
 
 少しお高めだが、味良し雰囲気良し。
 
-&lt;Picture src={islandwoodBurger} caption={&apos;バーガー&apos;} /&gt;
-&lt;Picture src={islandwoodCoffee} caption={&apos;コーヒー&apos;} /&gt;
+&lt;Picture src={islandwoodBurger} caption={&apos;朝食用のバーガー&apos;} /&gt;
+&lt;Picture src={islandwoodCoffee} caption={&apos;そしてコーヒー&apos;} /&gt;
 
 
-https://www.instagram.com/islandwood_breakfast/
 
-##### Curry 36（ベルリン）
+##### Curry 36（ベルリン）[^curry36]
 
-ベルリン名物 Curry Wurst のお店。ドイツはトルコ系移民が多く、ケバブが名物らしい。curry wrust もトルココミュニティで生まれた料理。
+ベルリン名物 curry Wurst のお店。ドイツはトルコ系移民が多く、ケバブが名物らしい。curry wrust もトルココミュニティで生まれた料理。
 日本ではあまり見かけない皮がないソーセージとカレースパイスの組み合わせが絶妙。
 
-&lt;Picture src={curry36Meal} caption={&apos;カリーブルスト&apos;} /&gt;
+&lt;Picture src={curry36Meal} caption={&apos;B級グルメ感&apos;} /&gt;
 
-https://www.instagram.com/curry36
 
-##### Plachutta Neuer Markt（ウィーン）
+##### Plachutta Neuer Markt（ウィーン）[^plachutta-neuermarkt]
 
 オーストリア料理のお店。シュニッツェルが超うまい。バターの風味が豚肉をここまで美味しくすることに感動。
 
-&lt;Picture src={plachuttaMeal} caption={&apos;シュニッツェル&apos;} /&gt;
+&lt;Picture src={plachuttaMeal} caption={&apos;ビールが合う&apos;} /&gt;
 
-https://www.plachutta-neuermarkt.at/
+
 
 ## 2026年の目標の振り返り
 
@@ -219,7 +213,14 @@ Claude Opus 5.5, 5.6 辺りから、自分の思考の大部分を任せられ�
 
 [^fde]: https://en.wikipedia.org/wiki/Forward_deployed_engineer
 [^komeda-nishiogikubo]: https://www.komeda.co.jp/shop/detail.html?id=1070
-[^nomad]: https://nomad-books.stores.jp/</content:encoded></item><item><title>PROGOS という英語スピーキングテストが良さそうだった</title><link>https://blog.nasustim.com/entry/2026-11-progos-speaking-test/</link><guid isPermaLink="true">https://blog.nasustim.com/entry/2026-11-progos-speaking-test/</guid><description>会社で新しい英語学習プログラムを試す機会をいただいた。 その際に、今現在の自分の英語力を測るために PROGOS というスピーキングテストを受けてほしいという指示を受け、実際に受験してみたらお手軽だしベンチマークを取るのに良さそうだったので、所感をまとめる。 PROGOS とは Web サイトは以下の通り。CEF...</description><pubDate>Sun, 29 Nov 2026 19:48:28 GMT</pubDate><content:encoded>会社で新しい英語学習プログラムを試す機会をいただいた。
+[^nomad]: https://nomad-books.stores.jp/
+[^plachutta-neuermarkt]: https://www.plachutta-neuermarkt.at/
+[^curry36]: https://www.instagram.com/curry36
+[^samcheon]: https://www.instagram.com/sancheongin/
+[^mongtan]: https://www.instagram.com/mongtan_official/
+[^islandwood]: https://www.instagram.com/islandwood_breakfast/
+[^mix]: https://www.instagram.com/chinese_restaurant_mix/
+[^yaeneko]: https://www.instagram.com/yaeneko_okinawasoba/</content:encoded></item><item><title>PROGOS という英語スピーキングテストが良さそうだった</title><link>https://blog.nasustim.com/entry/2026-11-progos-speaking-test/</link><guid isPermaLink="true">https://blog.nasustim.com/entry/2026-11-progos-speaking-test/</guid><description>会社で新しい英語学習プログラムを試す機会をいただいた。 その際に、今現在の自分の英語力を測るために PROGOS というスピーキングテストを受けてほしいという指示を受け、実際に受験してみたらお手軽だしベンチマークを取るのに良さそうだったので、所感をまとめる。 PROGOS とは Web サイトは以下の通り。CEF...</description><pubDate>Sun, 29 Nov 2026 19:48:28 GMT</pubDate><content:encoded>会社で新しい英語学習プログラムを試す機会をいただいた。
 
 その際に、今現在の自分の英語力を測るために PROGOS というスピーキングテストを受けてほしいという指示を受け、実際に受験してみたらお手軽だしベンチマークを取るのに良さそうだったので、所感をまとめる。
 
