@@ -2,6 +2,8 @@
 import Picture from &apos;@/astro-custom-components/picture.astro&apos;;
 import timelineTrips2026 from &apos;@/content/assets/retrospective-2026/timeline-trips-2026.mov&apos;;
 import korea01 from &apos;@/content/assets/retrospective-2026/korea01.jpg&apos;;
+import mongtanOutside from &apos;@/content/assets/retrospective-2026/IMG_0606.jpg&apos;;
+import mongtanMeal from &apos;@/content/assets/retrospective-2026/IMG_0629.jpg&apos;;
 
 X を眺めていたら沢山の振り返り記事ポストが目に入ったので、僕も書いてみる。
 
@@ -94,6 +96,19 @@ https://blog.nasustim.com/entry/enrolled-in-online-cs-masters
 妻の休みに合わせて。航空券は往復LCC で、二人で7万円くらい。こちらも直前に取ったが、数ヶ月前に取っていればもう少し安く抑えられたかもしれない。
 
 &lt;Picture src={korea01} caption={&apos;初めての漢江ラーメン。近くのコンビニで袋麺を買ってこのようなマシンにセットして作る。&apos;} /&gt;
+
+### 美味しかったお店
+
+#### 海外
+
+##### 夢炭（ソウル）
+
+CatchTable のオススメで見つけたお店。2,3時間待ってやっと入店できたが、それに見合う美味しさだった。
+
+&lt;Picture src={mongtanOutside} caption={&apos;店舗の外観。地下鉄龍山駅から歩いて3,4分ほどの場所。近くにはソウル駅から南に伸びた KTX の線路沿の下町が広がりディープな雰囲気。&apos;} /&gt;
+&lt;Picture src={mongtanMeal} caption={&apos;味付けがされた韓牛の焼肉。ほんのり甘くてとても美味しかった。&apos;} /&gt;
+
+https://www.instagram.com/mongtan_official/
 
 
 ## 来年の目標
