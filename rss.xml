@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Mitsuhiro Hibino&apos;s Blog</title><description>Latest articles from Mitsuhiro Hibino&apos;s blog (https://blog.nasustim.com)</description><link>https://blog.nasustim.com/</link><language>ja</language><item><title>2026年の振り返り</title><link>https://blog.nasustim.com/entry/retrospective-2026/</link><guid isPermaLink="true">https://blog.nasustim.com/entry/retrospective-2026/</guid><description>X を眺めていたら沢山の振り返り記事ポストが目に入ったので、僕も書いてみる。 昨年の振り返り → https://blog.nasustim.com/entry/retrospective-2025 仕事 今年のトピックをまとめると、前半は「PM業とAI活用」、後半は「セキュリティ対策」だろう。 今年4月から社内...</description><pubDate>Wed, 30 Dec 2026 15:46:40 GMT</pubDate><content:encoded>import Movie from &apos;@/astro-custom-components/movie.astro&apos;;
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Mitsuhiro Hibino&apos;s Blog</title><description>Latest articles from Mitsuhiro Hibino&apos;s blog (https://blog.nasustim.com)</description><link>https://blog.nasustim.com/</link><language>ja</language><item><title>2026年の振り返り</title><link>https://blog.nasustim.com/entry/retrospective-2026/</link><guid isPermaLink="true">https://blog.nasustim.com/entry/retrospective-2026/</guid><description>X を眺めていたら沢山の振り返り記事ポストが目に入ったので、僕も書いてみる。 昨年の振り返り → https://blog.nasustim.com/entry/retrospective-2025 仕事 引き続き株式会社MIXIで働いている。3月で勤続5年を迎えた。小学校の次に長い所属先となっているのは、飽き性...</description><pubDate>Wed, 30 Dec 2026 15:46:40 GMT</pubDate><content:encoded>import Movie from &apos;@/astro-custom-components/movie.astro&apos;;
 import Picture from &apos;@/astro-custom-components/picture.astro&apos;;
 import timelineTrips2026 from &apos;@/content/assets/retrospective-2026/timeline-trips-2026.mov&apos;;
 import korea01 from &apos;@/content/assets/retrospective-2026/korea01.jpg&apos;;
@@ -11,26 +11,26 @@ X を眺めていたら沢山の振り返り記事ポストが目に入ったの
 
 ## 仕事
 
-今年のトピックをまとめると、前半は「PM業とAI活用」、後半は「セキュリティ対策」だろう。
+引き続き株式会社MIXIで働いている。3月で勤続5年を迎えた。小学校の次に長い所属先となっているのは、飽き性な僕にしてはなかなか感慨深いことだ。
 
-今年4月から社内支援先が変わり、規模が大きめのグループ会社への出向を開始した。
+今年のトピックを一言で言うと、前半は「PM業とAI活用」、後半は「セキュリティ対策」だろう。
+
+今年4月から支援先が変わり、別のグループ会社への出向を開始した。
 それまで支援していたスタートアップとは打って変わり、社員数もサービス規模も大きい会社である。
 出向先でのミッションは「長年運用されてきたシステムからの大規模移行とリアーキテクチャ」だった。
 
-初期はプレイヤーとして現場に入り、途中からはプロジェクト全体の進め方の決定や進行管理を任せていただいた。
-20人超が関わるプロジェクトを途中から引き受けた上に、出向開始から間もない中で設定された期限までに成果を出す必要があった。
+初期はプレイヤーとして現場に入った。途中からはプロジェクト全体の進め方の決定や進行管理を任せていただいた。
+20人超が関わるプロジェクトを途中から引き継いだ上で、出向開始から間もない中で設定された期限までに成果を出す必要があった。
 動かせる/動かせない数字を整理すること、常にプロジェクト全体を俯瞰して起こりそうな問題を先回りして対処すること。これらが大切であることは疑いようがないが、PM業に集中する機会があったからこそ自覚的になれたと思う。結果的に、オンスケジュールで目標に到達することができた。自分にとってチャレンジングな状況だったが、挑戦したことは良い経験になった。
 
 システム移行を加速させる手段としてAI活用に注力した。それまで無かったローカル開発環境の整備から、ローカル環境での AI 活用ワークショップの開催まで、幅広く取り組んだ。
 2025年にはForward Deployed Engineer[^fde]というロールがバズワードになっていたが、現場課題にフィットする形でのAI活用促進はその文脈でも説明できそうだ。
 
 また、8,9月以降は主要ミドルウェアでバンバン脆弱性が見つかり、僕も例に漏れず対応に追われていた。
-PHP アップデートが公開される日本時間 23 時ごろに対応に当たったこともあった。
+PHP アップデートが公開される日本時間23時ごろに対応に当たったこともあった。コドモンさん、pixivさんといったPHPを使っている企業が次々緊急メンテナンスを入れており、物々しい雰囲気を感じていたことがXのポストにも現れている。
 
 &lt;blockquote class=&quot;twitter-tweet&quot;&gt;&lt;p lang=&quot;ja&quot; dir=&quot;ltr&quot;&gt;明日世界は終わっているかもしれん&lt;/p&gt;&amp;mdash; おみつ (@nasustim) &lt;a href=&quot;https://x.com/nasustim/status/2112882173523202193?ref_src=twsrc%5Etfw&quot;&gt;October 21, 2026&lt;/a&gt;&lt;/blockquote&gt;
 &lt;script async src=&quot;https://platform.x.com/widgets.js&quot; charset=&quot;utf-8&quot;&gt;&lt;/script&gt;
-
-&lt;small&gt;物々しい雰囲気を感じていたPHPアップデート対応前夜&lt;/small&gt;
 
 どうしてもセキュリティ診断ツールの発見したIssueへの即時対処が求められる。
 一方で、やるべきこと/後回しにできることの整理（リソースのアクセス管理状況に応じて、とか）をしないと、効率よく対処できない。
@@ -40,22 +40,24 @@ PHP アップデートが公開される日本時間 23 時ごろに対応に当
 
 ## 学業
 
-AI 時代にエンジニアとしての素地を固めたいと考え、今年 CU Boulder の門を叩いた。
+改めてソフトウェアエンジニアとしての素地を固めたいと考え、CU Boulder の門を叩いた。
 
 https://blog.nasustim.com/entry/enrolled-in-online-cs-masters
 
 12 月時点では基礎科目（Network System, DSA）を履修し終えたところである。
-特に DSA は Dynamic Programming, Linear Programming といった CS の大学院レベルの内容をまとめたシリーズになっており、理解するのが一苦労だった。AI に日本語で理解できていない部分を質問しまくるようなスタイルでなんとか外形を把握することができたような状態である。授業で示された副教材を NotebookLM に読み込ませ、Podcast 形式にして散歩中聴いたのはなかなか効果的だった気がする。
+特に DSA は Dynamic Programming, Linear Programming, ヒューリスティックといった CS 分野における大学院レベルの内容をまとめたシリーズで、内容を理解するのにも一苦労だった。AI に理解できていない部分を質問しまくるようなスタイルでなんとか概念を掴めたような状態である。授業で示された副教材を NotebookLM に読み込ませ、Podcast 形式にして散歩中聴いたのはなかなか効果的だった気がする。
 
-仕事に集中して少し進度は遅れ気味だが、着実に履修を続けていきたい。
+当初の想定より進度は遅れ気味だが、着実に履修を続けていきたい。
 
 ## 生活
 
-念願の一軒家を購入した。場所は東京の中でも西部エリアである。
-春まで暮らしていた下北沢よりは利便性も低い。オフィス出社も少し時間はかかるようになったが、静かで落ち着いた環境で定住できるのは嬉しい。
-また、吉祥寺, 荻窪, 西荻窪といったエリアが休日過ごす主なスポットになった。
+一軒家を購入した。
+絶賛売り出し中即入居可の物件だったため、3月に内見し、GW 中に入居まで完了させた。ローン審査の書類を用意するために、区役所や相模原市役所（2025年元日時点の住所）にも忙しなく足を運んだ。とても忙しい4月だったし、数千万円オーダーのローンを返し切れるのか不安になることもあった。最終的にGeminiと自分の一生のロードマップと収入ベストケース/ワーストケースを整理したスプシを作って自分を納得させた。
 
-気合を入れて住宅ローンを返済していこう。
+場所はいわゆる城西エリアの中でも西の果てである。春まで暮らしていた下北沢と比べると、オフィス出社にかかる時間は増えてしまった。しかしながら、思い立ったら都心にアクセスしやすい立地でありながら喧騒から離れた落ち着いた環境で、個人的にかなり気に入っている。
+
+また、休日のちょっとした買い物は吉祥寺, 荻窪, 西荻窪で済ませるようになった。
+特に西荻窪はコンパクトな街に個性的なお店が集中していて、ふらふらするのが結構楽しい。コメダ珈琲 西荻窪店[^komeda-nishiogikubo]で勉強や作業をしたのち、北西方面に歩いて旅の本屋のまど[^nomad]で旅行雑誌を漁るのが定番の過ごし方になりつつある。
 
 ## misc
 
@@ -69,11 +71,11 @@ https://blog.nasustim.com/entry/enrolled-in-online-cs-masters
 
 3 月頃、その時担当していたプロジェクトがひと段落したタイミングで台湾に行った。 JAL の 羽田 - 那覇 - 台北（桃園）の便がセールで往復5万円台だったので、出発10日前に即決した。
 
+タイミングよく台北ビエンナーレが開催されていたので立ち寄った。
+
 &lt;blockquote class=&quot;twitter-tweet&quot;&gt;&lt;p lang=&quot;ja&quot; dir=&quot;ltr&quot;&gt;見応えがあって満足。
 台北ビエンナーレの期間中だったんだけど、お国柄か国際対立を扱う作品が多いですね。でもマテリアルで攻めてる作品ばっかり撮ってた🙃 https://t.co/6OyBrZFwkl&lt;/p&gt;&amp;mdash; おみつ (@nasustim) &lt;a href=&quot;https://x.com/nasustim/status/2034152864919261376?ref_src=twsrc%5Etfw&quot;&gt;March 18, 2026&lt;/a&gt;&lt;/blockquote&gt;
 &lt;script async src=&quot;https://platform.x.com/widgets.js&quot; charset=&quot;utf-8&quot;&gt;&lt;/script&gt;
-
-&lt;small&gt;タイミングよく台北ビエンナーレが開催されていた&lt;/small&gt;
 
 #### 8月: ドイツ - チェコ - オーストリア
 
@@ -111,7 +113,9 @@ AI エージェントがとにかく賢くなり、職業エンジニアには�
 
 ----
 
-[^fde]: https://en.wikipedia.org/wiki/Forward_deployed_engineer</content:encoded></item><item><title>PROGOS という英語スピーキングテストが良さそうだった</title><link>https://blog.nasustim.com/entry/2026-11-progos-speaking-test/</link><guid isPermaLink="true">https://blog.nasustim.com/entry/2026-11-progos-speaking-test/</guid><description>会社で新しい英語学習プログラムを試す機会をいただいた。 その際に、今現在の自分の英語力を測るために PROGOS というスピーキングテストを受けてほしいという指示を受け、実際に受験してみたらお手軽だしベンチマークを取るのに良さそうだったので、所感をまとめる。 PROGOS とは Web サイトは以下の通り。CEF...</description><pubDate>Sun, 29 Nov 2026 19:48:28 GMT</pubDate><content:encoded>会社で新しい英語学習プログラムを試す機会をいただいた。
+[^fde]: https://en.wikipedia.org/wiki/Forward_deployed_engineer
+[^komeda-nishiogikubo]: https://www.komeda.co.jp/shop/detail.html?id=1070
+[^nomad]: https://nomad-books.stores.jp/</content:encoded></item><item><title>PROGOS という英語スピーキングテストが良さそうだった</title><link>https://blog.nasustim.com/entry/2026-11-progos-speaking-test/</link><guid isPermaLink="true">https://blog.nasustim.com/entry/2026-11-progos-speaking-test/</guid><description>会社で新しい英語学習プログラムを試す機会をいただいた。 その際に、今現在の自分の英語力を測るために PROGOS というスピーキングテストを受けてほしいという指示を受け、実際に受験してみたらお手軽だしベンチマークを取るのに良さそうだったので、所感をまとめる。 PROGOS とは Web サイトは以下の通り。CEF...</description><pubDate>Sun, 29 Nov 2026 19:48:28 GMT</pubDate><content:encoded>会社で新しい英語学習プログラムを試す機会をいただいた。
 
 その際に、今現在の自分の英語力を測るために PROGOS というスピーキングテストを受けてほしいという指示を受け、実際に受験してみたらお手軽だしベンチマークを取るのに良さそうだったので、所感をまとめる。
 
