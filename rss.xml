@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Mitsuhiro Hibino&apos;s Blog</title><description>Latest articles from Mitsuhiro Hibino&apos;s blog (https://blog.nasustim.com)</description><link>https://blog.nasustim.com/</link><language>ja</language><item><title>2026年の振り返り</title><link>https://blog.nasustim.com/entry/retrospective-2026/</link><guid isPermaLink="true">https://blog.nasustim.com/entry/retrospective-2026/</guid><description>X を眺めていたら沢山の振り返り記事ポストが目に入ったので、僕も書いてみる。 昨年の振り返り → https://blog.nasustim.com/entry/retrospective-2025 仕事 引き続き株式会社 MIXI で働いている。3月で勤続5年を迎えた。飽き性な僕にとって小学校の次に長い所属先と...</description><pubDate>Wed, 30 Dec 2026 15:46:40 GMT</pubDate><content:encoded>import Movie from &apos;@/astro-custom-components/movie.astro&apos;;
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Mitsuhiro Hibino&apos;s Blog</title><description>Latest articles from Mitsuhiro Hibino&apos;s blog (https://blog.nasustim.com)</description><link>https://blog.nasustim.com/</link><language>ja</language><item><title>2026年の振り返り</title><link>https://blog.nasustim.com/entry/retrospective-2026/</link><guid isPermaLink="true">https://blog.nasustim.com/entry/retrospective-2026/</guid><description>X を眺めていたら沢山の振り返り記事ポストが目に入ったので、僕も書いてみる。 昨年の振り返り → https://blog.nasustim.com/entry/retrospective-2025 仕事 現職は3月で勤続5年を迎えた。飽き性な僕にとって小学校の次に長い所属先となっているのは感慨深い。 今年のトピ...</description><pubDate>Wed, 30 Dec 2026 15:46:40 GMT</pubDate><content:encoded>import Movie from &apos;@/astro-custom-components/movie.astro&apos;;
 import Picture from &apos;@/astro-custom-components/picture.astro&apos;;
 import timelineTrips2026 from &apos;@/content/assets/retrospective-2026/timeline-trips-2026.mov&apos;;
 import koreaRamen from &apos;@/content/assets/retrospective-2026/korea-ramen.jpg&apos;;
@@ -21,7 +21,7 @@ X を眺めていたら沢山の振り返り記事ポストが目に入ったの
 
 ## 仕事
 
-引き続き株式会社 MIXI で働いている。3月で勤続5年を迎えた。飽き性な僕にとって小学校の次に長い所属先となっているのは感慨深い。
+現職は3月で勤続5年を迎えた。飽き性な僕にとって小学校の次に長い所属先となっているのは感慨深い。
 
 今年のトピックを一言で言うと、前半は「PM 業と AI 活用」、後半は「セキュリティ対策」だろう。
 
@@ -535,7 +535,7 @@ Scapy やコンテナ環境を使った演習も用意されていたので、�
 
 ---
 
-新たな環境では自分が一番素人だから、素直に学ぶ姿勢で臨むことが大事だと思う。</content:encoded></item><item><title>2025年の振り返り</title><link>https://blog.nasustim.com/entry/retrospective-2025/</link><guid isPermaLink="true">https://blog.nasustim.com/entry/retrospective-2025/</guid><description>2025年もあっという間にあと数時間で終わりを迎えるところだ。 僕にとっては怒涛の一年だった。仕事でも私生活でも変化が大きかった。 11月で31歳になったが、子どもの頃よりずっと時間の流れを速く感じていると思う。 時間やタスクとの向き合い方をアップデートする必要性を感じる。 仕事 株式会社 MIXI で働いている...</description><pubDate>Wed, 31 Dec 2025 12:44:40 GMT</pubDate><content:encoded>import Picture from &apos;@/astro-custom-components/picture.astro&apos;;
+新たな環境では自分が一番素人だから、素直に学ぶ姿勢で臨むことが大事だと思う。</content:encoded></item><item><title>2025年の振り返り</title><link>https://blog.nasustim.com/entry/retrospective-2025/</link><guid isPermaLink="true">https://blog.nasustim.com/entry/retrospective-2025/</guid><description>2025年もあっという間にあと数時間で終わりを迎えるところだ。 僕にとっては怒涛の一年だった。仕事でも私生活でも変化が大きかった。 11月で31歳になったが、子どもの頃よりずっと時間の流れを速く感じていると思う。 時間やタスクとの向き合い方をアップデートする必要性を感じる。 仕事 現職はもうすぐ勤続5年だ。 今年...</description><pubDate>Wed, 31 Dec 2025 12:44:40 GMT</pubDate><content:encoded>import Picture from &apos;@/astro-custom-components/picture.astro&apos;;
 import toeic from &apos;@/content/assets/retrospective-2025/toeic.png&apos;;
 
 2025年もあっという間にあと数時間で終わりを迎えるところだ。
@@ -548,7 +548,7 @@ import toeic from &apos;@/content/assets/retrospective-2025/toeic.png&apos;;
 
 ## 仕事
 
-株式会社 MIXI で働いている。2021年3月に入社したのでもうすぐ5年だ。
+現職はもうすぐ勤続5年だ。
 
 今年の初め頃、本務を新しい部署に移すことになった。CVC 部門[^cvc]の一部で、グループ会社の PMI が専門の部署である。転じて本体の事業支援を行う場合もある。
 現在の業務は、グループ会社でのエンジニアチームのマネジメントが中心だ。最近はコーディングエージェントのおかげでコードエディタを開く機会もだいぶん減った。
